@@ -1,0 +1,4 @@
+[tasks.upgrade]
+run = """
+ya pkg upgrade --discard
+"""
